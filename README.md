@@ -47,6 +47,8 @@ hahdadkot’s 27.6% estimate is moderately reliable—well above the 50-househol
 2. _It hides statistical uncertainty completely, making estimates from thin-sample districts (under 50 households) look just as precise as well-sampled ones.
 
 3. _Area distortion draws visual attention to geographically large, sparsely populated districts rather than actual food-insecurity ranking or household burden.
+
+   
 ![Redesign](figures/q5_redesign.svg)
 
 My redesigned ranked dot-plot with 95% confidence intervals replaces colored map polygons with a direct comparison of every district's food-insecurity share from highest to lowest. It immediately reveals exact rankings, exposes extreme outliers without arbitrary quantile bin edges, and displays sampling uncertainty as horizontal error bars—highlighting thin-sample districts (under 50 households) in red and the focus district (Shahdadkot) in blue so readers can judge reliability before drawing conclusions. However, this redesign gives up geography: readers can no longer see spatial clustering, neighboring district effects, or regional patterns across Pakistan's provinces at a glance. It also loses instant macro-level readability because packing 126 labeled districts onto one vertical axis makes individual labels small and hard to scan without zooming
