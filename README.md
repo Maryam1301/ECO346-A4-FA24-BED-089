@@ -31,8 +31,7 @@ Quantiles force equal district counts per bin (25–26 each), compressing skewed
 | Sindh | 13.8 |
 | Balochistan | 20.9 |
 
-**Answer (max 80 words):**
-_WRITE HERE_
+Provincial averages smooth out sharp within-province inequality, masking severe local deprivation behind moderate regional figures. For instance, a province can appear relatively comfortable overall while containing pockets of acute food insecurity—or vice versa—which distorts targeted aid. Looking at your district choropleth (for example, high-burden districts in Balochistan or Sindh alongside lower-burden districts in the same province), district-level mapping is essential to spot hotspots that provincial aggregation erases.
 
 ## Q4. Focus district: Shahdadkot
 - Share: 27.6%
