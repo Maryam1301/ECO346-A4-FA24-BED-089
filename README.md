@@ -19,8 +19,7 @@
 | Quantile | 0.7 | 6.4, 9.7, 14.3, 21.1, 58.8 | 26, 25, 25, 25, 25 |
 | Fisher-Jenks | 0.7 | 7.5, 14.8, 23.0, 32.0, 58.8 | 34, 44, 31, 12, 5 |
 
-**Answer (max 80 words):**
-_WRITE HERE_
+Quantiles force equal district counts per bin (25–26 each), compressing skewed high values into one wide top band (21.1–58.8%) while splitting similar moderate districts across colors. Fisher-Jenks minimizes within-class variance, clustering most districts into lower-to-mid bands (34, 44, 31) and isolating the 5 extreme hotspots (32.0–58.8%). I would publish Fisher-Jenks because it preserves true severity clusters for policy decisions rather than artificially equalizing visual areas.
 
 ## Q3. Province against district
 ![Province and district](figures/q3_province_vs_district.svg)
